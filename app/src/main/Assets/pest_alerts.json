@@ -1,0 +1,11 @@
+{
+  "rice": {
+    "pest": "Watch for Brown Plant Hopper infestation."
+  },
+  "wheat": {
+    "pest": "Aphids may appear during cool weather."
+  },
+  "maize": {
+    "pest": "Fall Armyworm attacks young maize plants."
+  }
+}

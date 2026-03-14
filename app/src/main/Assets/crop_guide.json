@@ -1,0 +1,11 @@
+{
+  "rice": {
+    "fertilizer": "Use nitrogen fertilizer every 20 days."
+  },
+  "wheat": {
+    "fertilizer": "Use phosphate fertilizer during early growth."
+  },
+  "maize": {
+    "fertilizer": "Use organic compost for better yield."
+  }
+}

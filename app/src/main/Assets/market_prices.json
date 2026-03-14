@@ -1,0 +1,11 @@
+{
+  "rice": {
+    "price": "₹2200 per quintal"
+  },
+  "wheat": {
+    "price": "₹2100 per quintal"
+  },
+  "maize": {
+    "price": "₹1900 per quintal"
+  }
+}
